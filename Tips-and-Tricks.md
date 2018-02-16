@@ -1,0 +1,1 @@
+To help with your Markdown formatting, install the markdownlint extension. 
