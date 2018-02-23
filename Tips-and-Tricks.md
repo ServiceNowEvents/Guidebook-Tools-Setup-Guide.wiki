@@ -1,4 +1,8 @@
+#Markdownlint
+
 To help with your Markdown formatting, install the markdownlint extension in VS Code. Click the square icon at the bottom of the left side to get to the extensions. Type "markdownlint" in the text box, and then click install. You will have to click "Reload" in order for your current window to get this. It will then show you places where you might have errors to look at. Hovering over the green squiggles will show what Markdownlint is complaining about.
+
+![Install Markdownlint](/images/Preview_Troubleshooting-FAQ_md_—_VSCode-Setup-Guide_wiki.png)
 
 You probably want to turn off a few rules that our convention violates. Create a file named .markdownlint.json in the root of your project, the same level as your guidebook.md file. Inside the file add this:
 
