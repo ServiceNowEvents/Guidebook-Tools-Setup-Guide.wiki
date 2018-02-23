@@ -1,1 +1,5 @@
-Welcome to the VSCode-Setup-Guide wiki!
+# Wiki for K18/CreatorCon Setup
+
+[Tips and Tricks](https://github.com/ServiceNowEvents/VSCode-Setup-Guide/wiki/Tips-and-Tricks)
+
+[Troubleshooting FAQ](https://github.com/ServiceNowEvents/VSCode-Setup-Guide/wiki/Troubleshooting-FAQ)
