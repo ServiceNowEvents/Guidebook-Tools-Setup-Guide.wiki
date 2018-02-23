@@ -14,7 +14,7 @@ If it is not installed, download and install the Git executable:
 
 This will require admin access. Open your Self Service application and select the option "Grant Temporary Admin Rights 2 Hours". If you don't have this, request access from Surf.
 
-![Self Service](/images/Self_Service_and_Spotlight_and_Employees___ServiceNow.png)
+![Self Service](https://github.com/ServiceNowEvents/VSCode-Setup-Guide/raw/master/images/self-service.png)
 
 ## Two Factor Authentication and Git
 
