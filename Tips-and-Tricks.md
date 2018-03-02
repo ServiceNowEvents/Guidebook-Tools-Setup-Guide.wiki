@@ -28,7 +28,7 @@ If you have an existing Word document you can convert it with [Pandoc](https://p
 
 1. [Install Pandoc](https://pandoc.org/installing.html)
 1. Open your Terminal or Command window
-1. 
+1. cd to the directory that holds your Word document
 1. Run:   pandoc -f docx -t markdown  --extract-media="." -o "name-of-your-output-md-file.md" "name-of-your-input-docx-file.docx"
 
 Example: :   pandoc -f docx -t markdown  --extract-media="." -o "lab1234.md" "lab1234.docx"
