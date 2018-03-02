@@ -21,3 +21,17 @@ Any rule can be turned on or off by adding it to this file with a value of "true
 In order to move your changes to GitHub and/or pull them down, you will use the Git Sync function of VS Code. In the Source Control section (3rd icon from the top on the left hand side), click the three dot menu, then choose **Sync**.
 
 ![Animated Gif of Sync](https://github.com/ServiceNowEvents/VSCode-Setup-Guide/raw/master/images/SyncGitHub.gif)
+
+# Converting from a Word Doc
+
+If you have an existing Word document you can convert it with [Pandoc](https://pandoc.org/). 
+
+1. [Install Pandoc](https://pandoc.org/installing.html)
+1. Open your Terminal or Command window
+1. 
+1. Run:   pandoc -f docx -t markdown  --extract-media="." -o "name-of-your-output-md-file.md" "name-of-your-input-docx-file.docx"
+
+Example: :   pandoc -f docx -t markdown  --extract-media="." -o "lab1234.md" "lab1234.docx"
+Expect to see all your document images under a folder named ‘media’
+Edit ‘name-of-your-output-md-file.md’ in VS Code. (include the media folder in VS Code)
+ 
