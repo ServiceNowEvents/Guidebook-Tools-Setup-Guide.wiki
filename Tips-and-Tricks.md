@@ -34,4 +34,38 @@ If you have an existing Word document you can convert it with [Pandoc](https://p
 Example: :   pandoc -f docx -t markdown  --extract-media="." -o "lab1234.md" "lab1234.docx"
 Expect to see all your document images under a folder named ‘media’
 Edit ‘name-of-your-output-md-file.md’ in VS Code. (include the media folder in VS Code)
+
+# Adam Stout's Team Notes
+
+[ Note - I removed a few that are already listed above - dhs ]
+
+These are my notes I shared with my team:
  
+##         Use VS Code
+### Recommended Extensions
+[ Markdown Preview Enhanced - Yiyi Wang ](https://marketplace.visualstudio.com/items?itemName=shd101wyy.markdown-preview-enhanced)
+
+[ Paste Image - mushan ](https://marketplace.visualstudio.com/items?itemName=mushan.vscode-paste-image)
+  Should already be installed if you used the SN Self-Service
+
+[ Code Spell Checker - Street Side Software ](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker)
+
+## File Structure
+*    Lab guide  MUST BE NAMED "guidebook.md" and located in the root of your repo - this is required for the automation to work.
+*    Recommended to not use "Lab #" as your headers since we then have labs in labs.  Try "Exercise #"
+ 
+## Use Markdown Syntax
+*    Code Blocks (start and end with ```)
+<pre>
+```javascript
+var groups = [];
+var group = current.assignment_group;
+while (group) {
+    groups.push(group);
+var gr = new GlideRecord('sys_user_group');
+gr.get(group);
+group = gr.getValue('parent');
+}
+groups;
+```
+</pre>
