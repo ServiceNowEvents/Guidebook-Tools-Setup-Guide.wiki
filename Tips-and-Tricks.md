@@ -1,3 +1,18 @@
+# How do I "Upload" the guidebook to SRC?
+You don't actually upload it to SRC. Edit your presentation, commit it to Git then either "git push" or sync to get the changed document. Then you need to create a "Release" for each of the review rounds. Doing that communicates to SRC that the guidebook is ready.
+
+1. Navigate to the releases for your repository
+
+    ![Releases page](https://github.com/ServiceNowEvents/VSCode-Setup-Guide/raw/master/images/find_release.png)
+
+1. Create a new release, named appropriately for the review stage
+
+    ![Create a new release](https://github.com/ServiceNowEvents/VSCode-Setup-Guide/raw/master/images/create_new_release.png)
+
+1. Publish that release
+    ![Releases page](https://github.com/ServiceNowEvents/VSCode-Setup-Guide/raw/master/images/publish_release.png)
+
+
 # Markdownlint
 
 To help with your Markdown formatting, install the markdownlint extension in VS Code. Click the square icon at the bottom of the left side to get to the extensions. Type "markdownlint" in the text box, and then click install. You will have to click "Reload" in order for your current window to get this. It will then show you places where you might have errors to look at. Hovering over the green squiggles will show what Markdownlint is complaining about.
