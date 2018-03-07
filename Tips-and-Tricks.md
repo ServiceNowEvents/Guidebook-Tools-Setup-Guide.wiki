@@ -5,11 +5,12 @@ You don't actually upload it to SRC. Edit your presentation, commit it to Git th
 
     ![Releases page](https://github.com/ServiceNowEvents/VSCode-Setup-Guide/raw/master/images/find_release.png)
 
-1. Create a new release, named appropriately for the review stage
+1. Create a new release
 
     ![Create a new release](https://github.com/ServiceNowEvents/VSCode-Setup-Guide/raw/master/images/create_new_release.png)
 
-1. Publish that release
+1. Fill out the information appropriately and publish that release
+
     ![Releases page](https://github.com/ServiceNowEvents/VSCode-Setup-Guide/raw/master/images/publish_release.png)
 
 
