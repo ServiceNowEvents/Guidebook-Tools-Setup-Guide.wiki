@@ -39,10 +39,3 @@ You may get pull requests submitted against your guidebook.md file as the editin
     ![Approve Changes](https://github.com/ServiceNowEvents/VSCode-Setup-Guide/raw/master/images/approve_changes.png)
 
 1. After that, go to the subsequent pull request and merge those changes as well. You want to do them in the order created so that the edits are applied in that order. If in doubt, feel free to reach out and ask for help from the editor.
-
-## Sync Early and Often 
-
-**Note** If these pull requests are open for long enough, administrators may accept them on your behalf. This will not happen if the content is changing, but for minor formatting edits or to fix broken imports this may be the case. It is important that you sync frequently to avoid getting conflicts when you modify files. Any time you return to editing your guidebook, always begin with a sync. 
-
-
-![Sync from VS Code](https://github.com/ServiceNowEvents/VSCode-Setup-Guide/raw/master/images/sync_vs_code.png)
