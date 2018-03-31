@@ -32,7 +32,7 @@ You may get pull requests submitted against your guidebook.md file as the editin
 
     ![Changes Requested](https://github.com/ServiceNowEvents/VSCode-Setup-Guide/raw/master/images/changes_requested.png)
 
-1. After the editor makes the changes, you will get a notification via email. The update will come in the form of a new pull request. If you look at the new one and are satisfied, then go first to the original pull request and approve changes, then merge in as above. 
+1. After the editor makes the changes, you will get a notification via email. The update will come in the form of a new pull request. If you look at the new changes and are satisfied, then go first to the original pull request and approve changes, then accept the new changes in the second pull request as outlined in the Accepting the Changes section above.
 
     ![Approve Changes](https://github.com/ServiceNowEvents/VSCode-Setup-Guide/raw/master/images/approve_changes.png)
 
